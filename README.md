@@ -1,14 +1,25 @@
-# SeedVideo Agent Kit — AI Video & 4K Image Generation Toolkit
+# SeedVideo Agent Kit — Discounted AI Video & 4K Image Generation API Toolkit (Up to 75% Off)
 
-Unified **Python / Node.js examples**, **MCP Server**, **AI Agent Skill (`SKILL.md`)**, and **n8n workflow** for calling 12 AI video and native 4K image generation models through a single pay-as-you-go REST API ([SeedVideoAPI](https://seedvideo.space/?utm_source=github)).
+**Low-cost, pay-as-you-go AI Video Generation API & 4K Image Generation API** — save **up to 75% vs. official rates** with zero monthly subscription, instant USDT (BEP20) billing, and **100% automatic refund** on failed or timed-out jobs ([SeedVideoAPI](https://seedvideo.space/?utm_source=github)).
 
-Supported models include **Seedance 2.6 Pro/Flash**, **Seedance 2.5 Pro**, **Kling 4.5 Pro**, **Hailuo H3**, **PixVerse V7**, **HappyWan**, **Muse 2.0**, and **Image 2.6 Sunburst 4K** — with no monthly subscription, pay-as-you-go USDT (BEP20) billing, and 100% automatic refund on failed or timed-out jobs.
+Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Codex / Cursor / Antigravity / Hermes, **Python & Node.js examples**, and an **n8n workflow** covering 12 models (**Seedance 2.6 Pro/Flash**, **Seedance 2.5 Pro**, **Kling 4.5 Pro**, **Hailuo H3**, **PixVerse V7**, **HappyWan**, **Muse 2.0**, and **Image 2.6 Sunburst 4K**).
+
+### Why Developers & AI Agents Use SeedVideoAPI (Price Advantage)
+
+| Highlight | Our Discounted Rate | Official Reference | Savings |
+| :--- | :--- | :--- | :--- |
+| **Seedance 2.6 Flash (Flat 4–30s 720p)** | **`$1.14 / job`** (`$0.038/s` at 30s) | `$3.60 / 30s` | **-68% OFF** |
+| **Hailuo H3 (Flat 4–15s 720p)** | **`$0.31 / job`** | `$0.90 / 15s` | **-66% OFF** |
+| **Muse 2.0 (4–60s 720p)** | **`$0.013 / sec`** (`$0.052` for 4s) | `$0.03 / sec` | **-57% OFF** |
+| **Image 2.6 Sunburst 4K (3840×2160 PNG)** | **`$0.013 / image`** | `$0.04 / image` | **-68% OFF** |
+| **Kling 4.5 Pro (10–45s 1080p)** | **`$0.071 / sec`** | `$0.14 / sec` | **-49% OFF** |
+| **PixVerse V7 (Flat 3–60s 720p)** | **`$2.15 / job`** (`$0.036/s` at 60s) | `$6.00 / 60s` | **-64% OFF** |
 
 - **Website:** https://seedvideo.space/?utm_source=github
-- **Live Pricing & 12-Model Catalog:** https://seedvideo.space/pricing?utm_source=github
+- **Full Discounted Pricing (12 Models):** https://seedvideo.space/pricing?utm_source=github
 - **Interactive API Docs:** https://seedvideo.space/docs?utm_source=github
 - **Machine-Readable Agent Spec (`docs.md`):** https://seedvideo.space/docs.md
-- **Free Trial:** Sign up at [seedvideo.space/register](https://seedvideo.space/register?utm_source=github) to receive **$0.10** trial balance (enough to test a 4K image at `$0.013` or a 4-second video clip at `$0.052`).
+- **Free Trial:** Sign up at [seedvideo.space/register](https://seedvideo.space/register?utm_source=github) to receive **$0.10** trial balance (test a 4K image at `$0.013` or a 4-second video clip at `$0.052` before depositing).
 
 ---
 
