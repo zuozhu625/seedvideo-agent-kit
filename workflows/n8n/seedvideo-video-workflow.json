@@ -1,0 +1,99 @@
+{
+  "name": "SeedVideoAPI — Async Video Generation & Download",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-1",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://seedvideo.space/v1/videos/generations",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer sk-vid-YOUR_API_KEY" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"model\": \"seedance-2.6-flash\",\n  \"prompt\": \"Slow cinematic aerial shot over misty pine mountains at sunrise, 35mm film\",\n  \"resolution\": \"720p\",\n  \"duration\": 5,\n  \"aspect_ratio\": \"16:9\"\n}"
+      },
+      "id": "submit-1",
+      "name": "Submit Video Task",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": { "amount": 5, "unit": "seconds" },
+      "id": "wait-1",
+      "name": "Wait 5s",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://seedvideo.space/v1/videos/tasks/{{ $json.task_id }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Authorization", "value": "Bearer sk-vid-YOUR_API_KEY" }
+          ]
+        }
+      },
+      "id": "poll-1",
+      "name": "Poll Task Status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            { "value1": "={{ $json.status }}", "operation": "equals", "value2": "succeeded" }
+          ]
+        }
+      },
+      "id": "if-done",
+      "name": "Is Succeeded?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1120, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $json.video_url }}",
+        "options": { "response": { "response": { "responseFormat": "file" } } }
+      },
+      "id": "download-1",
+      "name": "Download MP4",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1340, 220]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Submit Video Task", "type": "main", "index": 0 }]] },
+    "Submit Video Task": { "main": [[{ "node": "Wait 5s", "type": "main", "index": 0 }]] },
+    "Wait 5s": { "main": [[{ "node": "Poll Task Status", "type": "main", "index": 0 }]] },
+    "Poll Task Status": { "main": [[{ "node": "Is Succeeded?", "type": "main", "index": 0 }]] },
+    "Is Succeeded?": {
+      "main": [
+        [{ "node": "Download MP4", "type": "main", "index": 0 }],
+        [{ "node": "Wait 5s", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

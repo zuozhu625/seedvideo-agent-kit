@@ -1,0 +1,71 @@
+name: Sync Live Model Catalog
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh README model table from live /v1/models
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          from pathlib import Path
+
+          req = urllib.request.Request(
+              "https://seedvideo.space/v1/models",
+              headers={"User-Agent": "seedvideo-agent-kit-sync/1.0"},
+          )
+          with urllib.request.urlopen(req, timeout=20) as r:
+              data = json.loads(r.read().decode("utf-8")).get("data", [])
+
+          rows = [
+              "| Model ID | Type | Billing | Resolutions & Rate (USD) | Duration | Ref Limits (Img / Vid / Aud) |",
+              "| :--- | :--- | :--- | :--- | :--- | :--- |",
+          ]
+          for m in data:
+              mid = m["id"]
+              mtype = "4K Image" if m.get("media_type") == "image" else "Video"
+              bill = "Flat per-job" if m.get("billing") == "per_generation" else "Per-second"
+              if m.get("billing") == "per_generation":
+                  pm = m.get("price_per_generation_usd") or {}
+                  unit = "/image" if mtype == "4K Image" else "/job"
+                  rates = ", ".join(
+                      (f"{k}: `${v:.3f}{unit}`" if v < 0.2 else f"{k}: `${v:.2f}{unit}`")
+                      for k, v in pm.items()
+                  )
+              else:
+                  pm = m.get("price_per_second_usd") or {}
+                  rates = ", ".join(f"{k}: `${v:.3f}/s`" for k, v in pm.items())
+              durs = m.get("durations") or []
+              dur_str = f"{durs[0]}–{durs[-1]}s" if durs else "Still"
+              lim = m.get("limits") or {}
+              lim_str = f"{lim.get('max_images', 0)} / {lim.get('max_videos', 0)} / {lim.get('max_audios', 0)}"
+              rows.append(f"| `{mid}` | {mtype} | {bill} | {rates} | {dur_str} | {lim_str} |")
+
+          table = "<!-- MODELS_TABLE_START -->\n" + "\n".join(rows) + "\n<!-- MODELS_TABLE_END -->"
+          p = Path("README.md")
+          txt = p.read_text(encoding="utf-8")
+          new_txt = re.sub(r"<!-- MODELS_TABLE_START -->.*?<!-- MODELS_TABLE_END -->", table, txt, flags=re.S)
+          if new_txt != txt:
+              p.write_text(new_txt, encoding="utf-8")
+              print("Updated README.md")
+          else:
+              print("No changes")
+          PY
+      - name: Commit updated catalog if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: sync live model catalog from seedvideo.space/v1/models"
+            git push
+          fi

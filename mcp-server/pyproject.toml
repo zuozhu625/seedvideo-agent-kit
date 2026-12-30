@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seedvideo-mcp-server"
+version = "0.1.0"
+description = "MCP Server for SeedVideoAPI — unified AI video and 4K image generation (Seedance 2.6, Kling 4.5, Hailuo H3, PixVerse V7, Image 2.6 4K)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "httpx>=0.27.0",
+  "mcp>=1.2.0",
+]
+
+[project.scripts]
+seedvideo-mcp = "server:main"

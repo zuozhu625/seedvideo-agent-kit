@@ -1,0 +1,11 @@
+{
+  "name": "seedvideo-node-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Node.js 18+ examples for SeedVideoAPI",
+  "scripts": {
+    "video": "node generate_video.mjs",
+    "image": "node generate_4k_image.mjs"
+  }
+}
