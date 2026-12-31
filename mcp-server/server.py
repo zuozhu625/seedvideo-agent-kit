@@ -3,7 +3,7 @@
 SeedVideoAPI MCP Server (stdio)
 
 Exposes 6 MCP tools for Claude Code, Cursor, Codex, Antigravity, and Claude Desktop:
-  - list_models: Fetch live 12-model catalog, pricing, and reference limits
+  - list_models: Fetch live 13-model catalog, pricing, and reference limits
   - get_balance: Check available/frozen USD balance and RPM limit
   - generate_video: Submit a video job (optionally wait & download MP4 locally)
   - get_video_task: Poll an existing video task

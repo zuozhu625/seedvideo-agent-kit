@@ -1,0 +1,31 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - seedvideoApiKey
+    properties:
+      seedvideoApiKey:
+        type: string
+        description: "Your SeedVideoAPI key (sk-vid-...) from https://seedvideo.space/dashboard"
+      seedvideoBaseUrl:
+        type: string
+        default: "https://seedvideo.space"
+        description: "Optional SeedVideoAPI base URL override (defaults to https://seedvideo.space)"
+  commandFunction: |-
+    (config) => ({
+      command: "python",
+      args: ["/app/server.py"],
+      env: {
+        SEEDVIDEO_API_KEY: config.seedvideoApiKey,
+        SEEDVIDEO_BASE_URL: config.seedvideoBaseUrl || "https://seedvideo.space"
+      }
+    })
+  exampleConfig:
+    seedvideoApiKey: "sk-vid-your-api-key"
+    seedvideoBaseUrl: "https://seedvideo.space"
+
+build:
+  dockerfile: "Dockerfile"
+  dockerBuildPath: "."
