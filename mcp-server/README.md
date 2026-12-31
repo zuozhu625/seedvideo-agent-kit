@@ -1,4 +1,6 @@
 # SeedVideoAPI MCP Server (`seedvideo-mcp`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zuozhu625-seedvideo-agent-kit-664989d4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zuozhu625-seedvideo-agent-kit-664989d4)
+
 
 <!-- mcp-name: io.github.zuozhu625/seedvideo-mcp -->
 
