@@ -25,12 +25,15 @@ from pathlib import Path
 from typing import Any, Optional
 
 import httpx
-from mcp.server.fastmcp import FastMCP
+try:
+    from mcp.server.mcpserver import MCPServer as _MCPServer
+except ImportError:
+    from mcp.server.fastmcp import FastMCP as _MCPServer
 
 from seedvideo_mcp import __version__
 
 BASE_URL = os.environ.get("SEEDVIDEO_BASE_URL", "https://seedvideo.space").rstrip("/")
-mcp = FastMCP("seedvideo-api")
+mcp = _MCPServer("seedvideo-api")
 
 
 def _auth_headers() -> dict[str, str]:
