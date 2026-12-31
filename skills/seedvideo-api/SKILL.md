@@ -1,11 +1,11 @@
 ---
 name: seedvideo-api
-description: Generate AI videos (Seedance 2.6, Seedance 2.5, Kling 4.5, Hailuo H3, PixVerse V7, HappyWan, Muse 2.0) and native 4K UHD images (Image 2.6 Sunburst 4K) via the SeedVideoAPI unified REST gateway (https://seedvideo.space). Use whenever the user asks to generate, animate, or batch-render AI videos or 4K images using their SeedVideoAPI key.
+description: Generate AI videos (Seedance 2.6, Seedance 2.5, MAGI-2 1080P, Kling 4.5, Hailuo H3, PixVerse V7, HappyWan, Muse 2.0) and native 4K UHD images (Image 2.6 Sunburst 4K) via the SeedVideoAPI unified REST gateway (https://seedvideo.space). Use whenever the user asks to generate, animate, or batch-render AI videos or 4K images using their SeedVideoAPI key.
 ---
 
 # SeedVideoAPI Agent Skill
 
-Use this skill to call all 12 AI video and 4K image generation models at `https://seedvideo.space` with exact parameter validation, reference media handling, and automatic file download.
+Use this skill to call all 13 AI video and 4K image generation models at `https://seedvideo.space` with exact parameter validation, reference media handling, and automatic file download.
 
 ## 1. Authentication & Live Spec
 
@@ -27,6 +27,8 @@ Pick the optimal model automatically from the user's plain-language request:
   - `seedance-2.6-flash` (`$0.052/s` 720p, `$0.209/s` 1080p, 10 img / 5 vid / 5 aud).
 - **22–30s vertical/widescreen clip at lowest cost (TikTok / Reels / Shorts):**
   - `seedance-2.6-flash-flat` (`$1.14` flat per job, 720p, 4–30s, 10 img / 0 vid / 5 aud).
+- **16–30s Full HD `1080p` clip at one flat price (best value 1080p multimodal):**
+  - `magi-2-1080p` (`$1.39` flat, 1080p, 4–30s, 10 img / 5 vid / 5 aud).
 - **16–30s multi-reference cinema clip (up to 30 images, 10 videos, 10 audios):**
   - `seedance-2.6-pro-flat` (`$1.85` flat, 720p, 4–30s) or `seedance-2.5-pro-flat` (`$1.69` flat, 5–30s).
 - **Short 4–15s `1080p` or `4K` cinema video:**

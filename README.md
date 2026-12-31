@@ -2,12 +2,13 @@
 
 **Low-cost, pay-as-you-go AI Video Generation API & 4K Image Generation API** — save **up to 75% vs. official rates** with zero monthly subscription, instant USDT (BEP20) billing, and **100% automatic refund** on failed or timed-out jobs ([SeedVideoAPI](https://seedvideo.space/?utm_source=github)).
 
-Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Codex / Cursor / Antigravity / Hermes, **Python & Node.js examples**, and an **n8n workflow** covering 12 models (**Seedance 2.6 Pro/Flash**, **Seedance 2.5 Pro**, **Kling 4.5 Pro**, **Hailuo H3**, **PixVerse V7**, **HappyWan**, **Muse 2.0**, and **Image 2.6 Sunburst 4K**).
+Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Codex / Cursor / Antigravity / Hermes, **Python & Node.js examples**, and an **n8n workflow** covering 13 models (**Seedance 2.6 Pro/Flash**, **Seedance 2.5 Pro**, **MAGI-2 1080P**, **Kling 4.5 Pro**, **Hailuo H3**, **PixVerse V7**, **HappyWan**, **Muse 2.0**, and **Image 2.6 Sunburst 4K**).
 
 ### Why Developers & AI Agents Use SeedVideoAPI (Price Advantage)
 
 | Highlight | Our Discounted Rate | Official Reference | Savings |
 | :--- | :--- | :--- | :--- |
+| **MAGI-2 1080P (Flat 4–30s Full HD)** | **`$1.39 / job`** (`$0.046/s` at 30s) | `$5.40 / 30s` | **-74% OFF** |
 | **Seedance 2.6 Flash (Flat 4–30s 720p)** | **`$1.14 / job`** (`$0.038/s` at 30s) | `$3.60 / 30s` | **-68% OFF** |
 | **Hailuo H3 (Flat 4–15s 720p)** | **`$0.31 / job`** | `$0.90 / 15s` | **-66% OFF** |
 | **Muse 2.0 (4–60s 720p)** | **`$0.013 / sec`** (`$0.052` for 4s) | `$0.03 / sec` | **-57% OFF** |
@@ -16,7 +17,7 @@ Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Co
 | **PixVerse V7 (Flat 3–60s 720p)** | **`$2.15 / job`** (`$0.036/s` at 60s) | `$6.00 / 60s` | **-64% OFF** |
 
 - **Website:** https://seedvideo.space/?utm_source=github
-- **Full Discounted Pricing (12 Models):** https://seedvideo.space/pricing?utm_source=github
+- **Full Discounted Pricing (13 Models):** https://seedvideo.space/pricing?utm_source=github
 - **Interactive API Docs:** https://seedvideo.space/docs?utm_source=github
 - **Machine-Readable Agent Spec (`docs.md`):** https://seedvideo.space/docs.md
 - **Free Trial:** Sign up at [seedvideo.space/register](https://seedvideo.space/register?utm_source=github) to receive **$0.10** trial balance (test a 4K image at `$0.013` or a 4-second video clip at `$0.052` before depositing).
@@ -88,6 +89,7 @@ See [`mcp-server/README.md`](./mcp-server/README.md) for full tool schemas and p
 | `seedance-2.6-pro` | Video | Per-second | 720p: `$0.062/s`, 1080p: `$0.130/s`, 4K: `$0.185/s` | 4–30s | 30 / 10 / 10 |
 | `seedance-2.6-flash` | Video | Per-second | 720p: `$0.052/s`, 1080p: `$0.209/s` | 4–30s | 10 / 5 / 5 |
 | `seedance-2.5-pro-flat` | Video | Flat per-job | 720p: `$1.69/job` | 5–30s | 30 / 10 / 10 |
+| `magi-2-1080p` | Video | Flat per-job | 1080p: `$1.39/job` | 4–30s | 10 / 5 / 5 |
 | `hailuo-h3` | Video | Flat per-job | 720p: `$0.31/job` | 4–15s | 9 / 3 / 3 |
 | `happywan-pro` | Video | Per-second | 480p: `$0.055/s`, 720p: `$0.102/s` | 4–45s | 50 / 0 / 10 |
 | `happywan-flat` | Video | Flat per-job | 480p: `$1.23/job`, 720p: `$2.00/job` | 4–45s | 50 / 0 / 10 |
