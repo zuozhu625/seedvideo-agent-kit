@@ -1,5 +1,7 @@
 # SeedVideo Agent Kit — Discounted AI Video & 4K Image Generation API Toolkit (Up to 75% Off)
 
+[![SeedVideoAPI MCP server](https://glama.ai/mcp/servers/zuozhu625/seedvideo-agent-kit/badges/score.svg)](https://glama.ai/mcp/servers/zuozhu625/seedvideo-agent-kit)
+
 **Low-cost, pay-as-you-go AI Video Generation API & 4K Image Generation API** — save **up to 75% vs. official rates** with zero monthly subscription, instant USDT (BEP20) billing, and **100% automatic refund** on failed or timed-out jobs ([SeedVideoAPI](https://seedvideo.space/?utm_source=github)).
 
 Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Codex / Cursor / Antigravity / Hermes, **Python & Node.js examples**, and an **n8n workflow** covering 13 models (**Seedance 2.6 Pro/Flash**, **Seedance 2.5 Pro**, **MAGI-2 1080P**, **Kling 4.5 Pro**, **Hailuo H3**, **PixVerse V7**, **HappyWan**, **Muse 2.0**, and **Image 2.6 Sunburst 4K**).
@@ -76,6 +78,15 @@ Add to your MCP client config (e.g. `.mcp.json`, `claude_desktop_config.json`, o
 ```
 
 See [`mcp-server/README.md`](./mcp-server/README.md) for full tool schemas and parameters.
+
+### Inspect & Try on Glama
+
+You can also view the **[SeedVideoAPI MCP Server listing on Glama](https://glama.ai/mcp/servers/zuozhu625/seedvideo-agent-kit)** before installing it locally:
+
+- Browse the server's 6 exposed MCP tools and check its live quality & security score
+- Test the server online directly in your browser using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+[![SeedVideoAPI MCP server](https://glama.ai/mcp/servers/zuozhu625/seedvideo-agent-kit/badges/score.svg)](https://glama.ai/mcp/servers/zuozhu625/seedvideo-agent-kit)
 
 ---
 
