@@ -35,6 +35,7 @@ Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Co
 | [`examples/python/`](./examples/python) | Runnable Python scripts for text-to-video, multimodal references (`images[]`/`videos[]`/`audios[]`), start/end frames, and 4K images | Backend services, batch pipelines, research scripts |
 | [`examples/nodejs/`](./examples/nodejs) | Zero-dependency Node.js 18+ ESM scripts (native `fetch`) | TypeScript/JS apps, Next.js/Vercel workers |
 | [`workflows/n8n/`](./workflows/n8n) | Importable **n8n** workflow JSON (Submit → Wait 5s → Poll → Download MP4) | No-code & low-code automation pipelines |
+| [`integrations/hypit/`](./integrations/hypit) | Optional **Hypit `0.3.1` Runtime Provider** (`@hypit/provider-seedvideo`) mapping `minimax-h3` and `seedance-2.5` with real-human portrait refs | Hypit video pipelines |
 
 ---
 
