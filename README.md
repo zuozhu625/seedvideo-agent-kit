@@ -143,6 +143,7 @@ Full multimodal documentation: https://seedvideo.space/docs?utm_source=github#re
 ## Guides & Benchmarks
 
 - [MAGI-2 1080P API Guide: Architecture, $1.39 Flat Pricing & Multimodal Setup](https://seedvideo.space/guides/magi-2-api-pricing-developer-guide?utm_source=github)
+- [Kling 4.5 Pro API Guide: 1,175 Elo Benchmarks, $0.071/s 1080p Pricing & Start/End Frame Prompting](https://seedvideo.space/guides/kling-4-5-pro-api-pricing-developer-guide?utm_source=github)
 - [How to Call Video & 4K Image APIs from Desktop AI Agents](https://seedvideo.space/guides/ai-agent-video-4k-image-api-guide?utm_source=github)
 - [2027 AI Video & 4K Image API Pricing Guide (Per-Second vs. Flat Rate)](https://seedvideo.space/guides/ai-video-4k-image-api-pricing-cost-guide-2027?utm_source=github)
 - [2027 AI Video Model Benchmark: Blind-Test Arena Rankings & Best Use Cases](https://seedvideo.space/guides/ai-video-model-benchmarks-2027?utm_source=github)
