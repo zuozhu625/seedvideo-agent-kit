@@ -8,7 +8,7 @@ Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Co
 
 | Highlight | Our Discounted Rate | Official Reference | Savings |
 | :--- | :--- | :--- | :--- |
-| **MAGI-2 1080P (Flat 4–30s Full HD)** | **`$1.39 / job`** (`$0.046/s` at 30s) | `$5.40 / 30s` | **-74% OFF** |
+| **MAGI-2 1080P (Flat 4–30s Full HD)** | **`$1.39 / job`** (`$0.046/s` at 30s) | `$2.40 / 30s` (`$0.08/s`) | **-42% OFF (beats Batch)** |
 | **Seedance 2.6 Flash (Flat 4–30s 720p)** | **`$1.14 / job`** (`$0.038/s` at 30s) | `$3.60 / 30s` | **-68% OFF** |
 | **Hailuo H3 (Flat 4–15s 720p)** | **`$0.31 / job`** | `$0.90 / 15s` | **-66% OFF** |
 | **Muse 2.0 (4–60s 720p)** | **`$0.013 / sec`** (`$0.052` for 4s) | `$0.03 / sec` | **-57% OFF** |
@@ -142,6 +142,7 @@ Full multimodal documentation: https://seedvideo.space/docs?utm_source=github#re
 
 ## Guides & Benchmarks
 
+- [MAGI-2 1080P API Guide: Architecture, $1.39 Flat Pricing & Multimodal Setup](https://seedvideo.space/guides/magi-2-api-pricing-developer-guide?utm_source=github)
 - [How to Call Video & 4K Image APIs from Desktop AI Agents](https://seedvideo.space/guides/ai-agent-video-4k-image-api-guide?utm_source=github)
 - [2027 AI Video & 4K Image API Pricing Guide (Per-Second vs. Flat Rate)](https://seedvideo.space/guides/ai-video-4k-image-api-pricing-cost-guide-2027?utm_source=github)
 - [2027 AI Video Model Benchmark: Blind-Test Arena Rankings & Best Use Cases](https://seedvideo.space/guides/ai-video-model-benchmarks-2027?utm_source=github)
