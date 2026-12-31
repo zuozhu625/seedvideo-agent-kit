@@ -14,7 +14,7 @@ Includes an **MCP Server**, **AI Agent Skill (`SKILL.md`)** for Claude Code / Co
 | **Muse 2.0 (4–60s 720p)** | **`$0.013 / sec`** (`$0.052` for 4s) | `$0.03 / sec` | **-57% OFF** |
 | **Image 2.6 Sunburst 4K (3840×2160 PNG)** | **`$0.013 / image`** | `$0.04 / image` | **-68% OFF** |
 | **Kling 4.5 Pro (10–45s 1080p)** | **`$0.071 / sec`** | `$0.14 / sec` | **-49% OFF** |
-| **PixVerse V7 (Flat 3–60s 720p)** | **`$2.15 / job`** (`$0.036/s` at 60s) | `$6.00 / 60s` | **-64% OFF** |
+| **PixVerse V7 (Flat 3–60s 720p)** | **`$2.15 / job`** (`$0.036/s` at 60s) | `$5.10 / 60s` (`$0.085/s`) | **-58% OFF** |
 
 - **Website:** https://seedvideo.space/?utm_source=github
 - **Full Discounted Pricing (13 Models):** https://seedvideo.space/pricing?utm_source=github
@@ -144,6 +144,7 @@ Full multimodal documentation: https://seedvideo.space/docs?utm_source=github#re
 
 - [MAGI-2 1080P API Guide: Architecture, $1.39 Flat Pricing & Multimodal Setup](https://seedvideo.space/guides/magi-2-api-pricing-developer-guide?utm_source=github)
 - [Kling 4.5 Pro API Guide: 1,175 Elo Benchmarks, $0.071/s 1080p Pricing & Start/End Frame Prompting](https://seedvideo.space/guides/kling-4-5-pro-api-pricing-developer-guide?utm_source=github)
+- [PixVerse V7 API Guide: 60s Single-Pass, 0.1s Timeline Syntax, $2.15 Flat Pricing & Model Comparison](https://seedvideo.space/guides/pixverse-v7-api-pricing-developer-guide?utm_source=github)
 - [How to Call Video & 4K Image APIs from Desktop AI Agents](https://seedvideo.space/guides/ai-agent-video-4k-image-api-guide?utm_source=github)
 - [2027 AI Video & 4K Image API Pricing Guide (Per-Second vs. Flat Rate)](https://seedvideo.space/guides/ai-video-4k-image-api-pricing-cost-guide-2027?utm_source=github)
 - [2027 AI Video Model Benchmark: Blind-Test Arena Rankings & Best Use Cases](https://seedvideo.space/guides/ai-video-model-benchmarks-2027?utm_source=github)
