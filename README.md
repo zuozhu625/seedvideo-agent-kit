@@ -57,6 +57,10 @@ Or install the reusable skill from [`skills/seedvideo-api/SKILL.md`](./skills/se
 Add AI video & 4K image generation tools natively to **Cursor**, **Claude Code**, **Codex**, **Antigravity**, or **Claude Desktop**:
 
 ```bash
+# Option A: Run directly via uvx (once published on PyPI)
+uvx seedvideo-mcp
+
+# Option B: Install from source
 cd mcp-server
 pip install -e .
 ```
@@ -67,8 +71,8 @@ Add to your MCP client config (e.g. `.mcp.json`, `claude_desktop_config.json`, o
 {
   "mcpServers": {
     "seedvideo": {
-      "command": "python",
-      "args": ["/absolute/path/to/seedvideo-agent-kit/mcp-server/server.py"],
+      "command": "uvx",
+      "args": ["seedvideo-mcp"],
       "env": {
         "SEEDVIDEO_API_KEY": "sk-vid-YOUR_API_KEY"
       }
@@ -76,6 +80,8 @@ Add to your MCP client config (e.g. `.mcp.json`, `claude_desktop_config.json`, o
   }
 }
 ```
+
+Or run from a local checkout with `"command": "python"` and `"args": ["/absolute/path/to/seedvideo-agent-kit/mcp-server/server.py"]`.
 
 See [`mcp-server/README.md`](./mcp-server/README.md) for full tool schemas and parameters.
 

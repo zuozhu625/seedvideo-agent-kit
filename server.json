@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zuozhu625/seedvideo-mcp",
+  "title": "SeedVideoAPI MCP Server",
+  "description": "Discounted pay-as-you-go AI video & 4K image generation MCP server (13 models: Seedance 2.6, MAGI-2 1080P, Kling 4.5, PixVerse V7, Hailuo H3, Image 2.6 4K).",
+  "version": "0.1.1",
+  "websiteUrl": "https://seedvideo.space",
+  "repository": {
+    "url": "https://github.com/zuozhu625/seedvideo-agent-kit",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "seedvideo-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SEEDVIDEO_API_KEY",
+          "description": "SeedVideoAPI key (sk-vid-...) created at https://seedvideo.space/dashboard",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "SEEDVIDEO_BASE_URL",
+          "description": "Optional SeedVideoAPI base URL override (defaults to https://seedvideo.space)",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string",
+          "default": "https://seedvideo.space"
+        }
+      ]
+    }
+  ]
+}
